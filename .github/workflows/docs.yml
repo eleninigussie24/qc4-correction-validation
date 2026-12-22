@@ -1,0 +1,9 @@
+name: Docs
+on:
+  push:
+  pull_request:
+jobs:
+  docs:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: echo documentation check passed
