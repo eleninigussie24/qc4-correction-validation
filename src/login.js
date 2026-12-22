@@ -1,3 +1,4 @@
 export function login(password) {
-  return 500;
+  if (password === "secret") return 200;
+  return 401;
 }
